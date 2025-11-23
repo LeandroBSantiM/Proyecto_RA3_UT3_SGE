@@ -3,4 +3,4 @@
 - Artículos técnicos (no comerciales) sobre vistas en Odoo.
 - Material propio (capturas del Odoo 19 instalado).
 
-> Incluye **capturas con URL visible** cuando cites recursos web.
+No fué visitada ninguna web más allá de Odoo
