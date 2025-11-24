@@ -1,0 +1,192 @@
+{
+  "main": {
+    "id": "085c806feb4ba548",
+    "type": "split",
+    "children": [
+      {
+        "id": "c6cd055ed188c91a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "28d975dd931d66b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "retos/Reto_01_Vistas_Odoo19_NombreAlumno_ApellidosAlumno/docs/99-bibliografia.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "99-bibliografia"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "400a8c0da393c8f6",
+    "type": "split",
+    "children": [
+      {
+        "id": "516bb156fe90ef7a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "069fbf8dc5ee3e97",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "de871bccc7554c8d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "73a011efb8e5742e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "993a1570f941fa6d",
+    "type": "split",
+    "children": [
+      {
+        "id": "db2482942b3a10b0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "c77720f8b1ccff53",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "retos/Reto_01_Vistas_Odoo19_NombreAlumno_ApellidosAlumno/docs/99-bibliografia.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 99-bibliografia"
+            }
+          },
+          {
+            "id": "d3a98da3c6bd14a0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "retos/Reto_01_Vistas_Odoo19_NombreAlumno_ApellidosAlumno/docs/99-bibliografia.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 99-bibliografia"
+            }
+          },
+          {
+            "id": "616171ab6f65954d",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "cd3974cb9b52687d",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "57b844b754454964",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "retos/Reto_01_Vistas_Odoo19_NombreAlumno_ApellidosAlumno/docs/99-bibliografia.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 99-bibliografia"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "28d975dd931d66b7",
+  "lastOpenFiles": [
+    "99-bibliografia.pdf",
+    "retos/Reto_01_Vistas_Odoo19_NombreAlumno_ApellidosAlumno/docs/00-vistas_odoo19.md",
+    "00-vistas_odoo19.pdf"
+  ]
+}
